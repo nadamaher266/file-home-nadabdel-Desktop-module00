@@ -1,0 +1,46 @@
+FOOD SPOTTED IN THE FRIDGE
+- Dairy & eggs: Eggs, Skyr yogurt, regular yogurt, milk, almond milk, cream cheese (St Môret), cheese slices and cheese blocks.
+- Vegetables: Lettuce, leafy greens, shredded carrots, whole carrots, red bell pepper, green bell pepper, cherry tomatoes and regular tomatoes.
+- Fruits: Strawberries, grapes, melon cubes, apples and citrus fruits (oranges/lemons).
+- Prepared foods: Deli meat, prepared salads, cut fruit and assorted packaged foods (contents not fully identifiable).
+- Condiments & sauces: Ketchup, mustard, mayonnaise, pickles, salad dressings and assorted jarred sauces.
+- Drinks: Orange juice, milk drinks, Coca-Cola, sparkling water and bottled water.
+
+DINNERS FOR THE NEXT 5 DAYS
+Day  |	Dish                                                                |People    |Fridge items used                                   |Preparation time
+--------------------------------------------------------------------------------------------------------------------------------------------------------------
+Day 1|	Chicken and vegetable stir-fry with rice                            |4         |Carrots, red and green peppers                      |25 minutes
+Day 2|	Cheese and deli meat omelette with fresh tomato and lettuce salad   |4	       |Eggs, cheese, deli meat, tomatoes, lettuce          |20 minutes
+Day 3|	Beef and tomato pasta with cheese and green salad (nut-free for Sam)|5	       |Tomatoes, cheese, lettuce, leafy greens             |30 minutes
+Day 4|	Red lentil and carrot soup with yogurt and toasted bread            |4	       |Carrots, tomatoes, yogurt, milk                     |25 minutes
+Day 5|	Homemade cheese and deli meat pizza with fresh salad (cheat meal)   |4	       |Cheese, deli meat, cherry tomatoes, lettuce, ketchup|30 minutes
+
+SHOPPING LIST
+Aisle: Meat & poultry
+Item	Estimated price (JOD)
+Chicken breast (800g–1kg)	4.50
+Minced beef (600g)	4.50
+
+Aisle: Dry goods & pasta
+Item	Estimated price (JOD)
+Rice (1kg)	1.50
+Pasta (500g)	0.80
+Red lentils (500g)	1.25
+
+Aisle: Bakery
+Item	Estimated price (JOD)
+Pizza bases (2 large)	2.00
+Bread	1.00
+
+Aisle: Fruits & vegetables
+Item	Estimated price (JOD)
+Potatoes (1.5kg)	1.50
+Onions (500g)	0.75
+Garlic (1 bulb)	0.50
+
+Aisle: Sauces & condiments
+Item	Estimated price (JOD)
+Tomato passata (1 jar)	1.00
+Soy sauce (1 bottle)	1.00
+
+Total: 20.30 JOD

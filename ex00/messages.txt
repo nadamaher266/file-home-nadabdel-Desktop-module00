@@ -1,0 +1,77 @@
+MESSAGE 1
+-tool used: ChatGPT
+-original prompt: "write me an email for my boss"
+-result:
+
+"Subject: General Inquiry
+
+Dear [Boss's Name],
+
+I hope this email finds you well.
+
+I am writing to you regarding [mention the reason for your email]. I would appreciate your guidance and feedback on this matter.
+
+Please let me know if you need any additional information.
+
+Thank you for your time and consideration.
+
+Best regards,
+[Your Name]
+"
+- Improved prompt:
+"I'm Project manager at Lumio, write me an email for my boss (Marek) telling him how Lumio's move to Magrathea will work , exact date and
+time, what everyone has to prepare, what is covered " + "for additional info "Lumio is moving its headquarters to the planet Magrathea, and you have
+decided to follow: you are moving in 5 weeks"+ " the current year is 7419"
+- Result:
+"
+Hi Marek,
+
+As Project Manager at Lumio, I would like to outline the plan for our upcoming headquarters relocation to Magrathea. Since the move is scheduled to take place in five weeks, I want to ensure everyone is properly informed and prepared.
+
+**1. Moving Date and Schedule**
+
+- Destination: Magrathea
+- Moving date: January 11, 7420
+- Preparation period: Five weeks, starting December 7, 7419
+- Moving time: To be confirmed.
+- Expected completion time: To be confirmed.
+
+**2. What Everyone Needs to Prepare**
+
+All employees should:
+- Back up important documents and company files.
+- Organise personal belongings and work equipment.
+- Make sure all ongoing projects and tasks are documented.
+- Identify any equipment or materials that need special transportation.
+- Ensure their work is ready for the transition.
+
+**3. What the Move Will Cover**
+
+The relocation will include:
+- Transportation of employees and personal belongings.
+- Relocation of office furniture and equipment.
+- Transfer of company documents, files, and operational resources.
+- Arrangements for the new headquarters and workspaces on Magrathea.
+- Ensuring employees can resume their work after arrival.
+
+**4. Moving Process**
+
+The relocation will be organised in four stages:
+
+1. Preparation: Employees organise their belongings and complete necessary backups.
+2. Packing and transportation: Equipment, furniture, and personal belongings are prepared for the journey.
+3. Relocation: Employees and company resources move to Magrathea.
+4. Setup and verification: Workspaces and essential resources are checked before normal operations resume.
+
+I will coordinate the relocation, monitor progress, and keep everyone updated throughout the process.
+
+Our goal is to make this transition as smooth and organised as possible, with minimal disruption to Lumio's operations.
+
+Best regards,
+
+Project Manager  
+Lumio
+"
+- What made the difference:
+First result: The email was too general, lacked details, and contained many placeholders because the AI didn't have enough information
+Second result: The email was clear, detailed, and specific. After providing more context, the AI included the moving date, preparations, what the move covers, and the relocation steps, with no unnecessary placeholders
